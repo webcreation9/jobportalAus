@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import './CategoryPills.css';
 
+
 const CategoryPills = ({ categories, activeSlug, allLink = '/career-advice' }) => {
   return (
     <div className="category-pills">
@@ -19,10 +20,11 @@ const CategoryPills = ({ categories, activeSlug, allLink = '/career-advice' }) =
           style={{ '--pill-color': cat.color }}
         >
           {cat.name}
+          
         </Link>
       ))}
     </div>
   );
 };
 
-export default CategoryPills;
+export default CategoryPills; 

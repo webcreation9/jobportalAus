@@ -4,7 +4,7 @@ import AdviceCard from '../Component/AdviceCard';
 import CategoryPills from '../Component/CategoryPills';
 import './AdviceCategory.css';
 
-const AdviceCategory = () => {
+const AdviceCategory = () => { 
   const { slug } = useParams();
   const [data, setData] = useState(null);
 

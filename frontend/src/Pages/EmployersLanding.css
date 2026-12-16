@@ -1,0 +1,439 @@
+/* ===== Base Layout ===== */
+.emp-landing-page {
+  min-height: 100vh;
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+.emp-hero {
+  /* background: #003580;  */
+  position: relative;
+  
+  width: 100%;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+}
+
+.emp-hero-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  display: flex;
+  height: 100%;
+  min-height: 600px;
+}
+
+/* ===== Image Side (Right) ===== */
+.emp-hero-image-wrapper {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60%; 
+  height: 100%;
+  z-index: 1;
+}
+
+.emp-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* ===== Text Side (Left) ===== */
+.emp-hero-content {
+  position: relative;
+  z-index: 3; /* Above the curve and image */
+  width: 50%;
+  padding: 4rem 2rem 4rem 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start; /* Aligns text to the left */
+  color: #ffffff;
+  text-align: left;
+}
+
+.emp-hero-badge {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #f3b44a; /* Gold accent color */
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.emp-hero-title {
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+  line-height: 1.1;
+  font-weight: 400;
+  margin: 0 0 1.5rem 0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: #ffffff;
+}
+
+.emp-hero-title em {
+  font-style: italic;
+  font-family: Georgia, serif; /* Elegant italic for "Fast." */
+}
+
+.emp-hero-desc {
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.6;
+  max-width: 450px;
+  margin-bottom: 2.5rem;
+  color: #ffffff;
+}
+
+.emp-hero-btn {
+  display: inline-block;
+  width: fit-content;
+  background: #f3b44a; /* Gold button */
+  color: #003580;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.emp-hero-btn:hover {
+  background: #e0a23e;
+  transform: translateY(-2px);
+}
+
+/* ===== The Sweeping Curve ===== */
+.emp-hero-curve {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2; /* Sits on top of the image, behind the text */
+  pointer-events: none; /* Lets you click things behind it if needed */
+}
+
+.emp-hero-curve svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ===== Value Section (Below Hero) ===== */
+.emp-value-strip {
+  background: #ffffff;
+  padding: 5rem 2rem 6rem;
+}
+
+.emp-value-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.emp-value-strip h2 {
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  color: #003580;
+  margin-bottom: 3rem;
+}
+
+/* .emp-value-container h2{
+ text-align:bottom;
+ font-weight:3vw;
+ font-family:'verdana,poppins,sans-serif';
+ } */ 
+.emp-value-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.emp-value-card {
+  background: #f4f9ff;
+  padding: 2.5rem 2rem;
+  border-radius: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.emp-value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,53,128,0.1);
+}
+
+.emp-value-card h3 {
+  color: #003580;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.emp-value-card p {
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ===== Responsive Design (Mobile & Tablet) ===== */
+@media (max-width: 1024px) {
+  .emp-hero-content {
+    width: 60%; /* Text gets slightly more room */
+    padding-left: 3rem;
+  }
+  .emp-hero-image-wrapper {
+    width: 55%;
+  }
+}
+
+@media (max-width: 768px) {
+  .emp-hero {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .emp-hero-container {
+    flex-direction: column;
+    min-height: auto;
+    padding-bottom: 3rem;
+  }
+
+  /* On mobile, the image goes below, text goes on top */
+  .emp-hero-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    border-radius: 50% 50% 0 0 / 15% 15% 0 0; /* Smooth CSS curve for mobile */
+    overflow: hidden;
+  }
+
+  .emp-hero-content {
+    width: 100%;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    align-items: center;
+  }
+
+  /* Hide the side SVG curve on mobile, we use the CSS border-radius instead */
+  .emp-hero-curve {
+    display: none; 
+  }
+  
+  .emp-value-strip {
+    padding: 3rem 1.5rem 4rem;
+  }
+}
+
+/* ===== Shared Container for New Sections ===== */
+.emp-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.emp-section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.emp-section-header h2 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  color: #003580;
+  /* font-weight: 700; */
+}
+
+/* ===== We Have All You Need Section ===== */
+.emp-features-section {
+  padding: 5rem 0;
+  background-color: #ffffff;
+}
+
+.emp-features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.emp-feature-card {
+  background: #f8fafc;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.emp-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 53, 128, 0.08);
+}
+
+.emp-icon-wrap {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  background: #e0f2fe;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emp-feature-card h3 {
+  color: #003580;
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.emp-feature-card p {
+  color: #475569;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* ===== 3 Simple Steps Section ===== */
+.emp-steps-section {
+  padding: 5rem 0;
+  background-color: #f4f9ff; /* Light blue background */
+}
+
+.emp-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.emp-step {
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+}
+
+.emp-step-number {
+  width: 60px;
+  height: 60px;
+  background: #003580;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 auto 1.5rem auto;
+  box-shadow: 0 4px 10px rgba(0, 53, 128, 0.2);
+}
+
+.emp-step h4 {
+  color: #003580;
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.emp-step p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* ===== AI Partners Section ===== */
+.emp-partners-section {
+  padding: 5rem 0;
+  background: #ffffff;
+}
+
+.emp-partner-block {
+  margin-bottom: 3rem;
+  padding-left: 1.5rem;
+  border-left: 4px solid #f3b44a; /* Gold accent line */
+}
+
+.emp-partner-block h3 {
+  color: #003580;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.emp-partner-block p {
+  color: #475569;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 800px;
+}
+
+/* ===== Testimonials Section ===== */
+.emp-testimonials-section {
+  padding: 5rem 0;
+  background-color: #f8fafc;
+}
+
+.emp-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.emp-testimonial-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.emp-testimonial-card p {
+  color: #334155;
+  font-style: italic;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ===== Resources / Bottom CTA Section ===== */
+.emp-resources-section {
+  padding: 6rem 0;
+  background: #003580; /* Blue background to bookend the page */
+  color: #ffffff;
+  text-align: center;
+}
+
+.emp-resources-content h2 {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.emp-resources-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto 2.5rem auto;
+  color: #e2e8f0;
+}
+
+/* ===== Responsive Adjustments for New Sections ===== */
+@media (max-width: 768px) {
+  .emp-container {
+    padding: 0 1.5rem;
+  }
+  
+  .emp-features-section,
+  .emp-steps-section,
+  .emp-partners-section,
+  .emp-testimonials-section,
+  .emp-resources-section {
+    padding: 3rem 0;
+  }
+
+  .emp-partner-block {
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .emp-step {
+    padding: 1rem;
+  }
+}
+

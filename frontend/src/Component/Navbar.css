@@ -1,4 +1,4 @@
-/* Navbar Container */
+/* ===== Navbar Container ===== */
 .navbar {
   position: fixed;
   top: 0;
@@ -6,28 +6,29 @@
   right: 0;
   z-index: 1000;
   background: #ffffff;
-  padding: 0 2rem;
   height: 80px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid #e8eaed;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
   transition: all 0.3s ease;
 }
 
 .navbar.scrolled {
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
   height: 70px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
 .navbar-container {
   max-width: 1400px;
   margin: 0 auto;
+  padding: 0 2rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 100%;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
-/* Logo Styles */
+/* ===== Logo ===== */
 .navbar-logo {
   display: flex;
   align-items: center;
@@ -36,35 +37,36 @@
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
+  letter-spacing: -0.5px;
 }
 
 .logo-aus {
-  color: #0066cc;
+  color: #0056d2; /* Bright vibrant blue */
   font-weight: 800;
 }
 
 .logo-careers {
-  color: #1a1a1a;
-  font-weight: 600;
+  color: #111111; /* Crisp black */
+  font-weight: 700;
 }
 
-/* Tagline Styles */
+/* ===== Tagline ===== */
 .navbar-tagline {
-  color: #8a8a8a;
+  color: #555555;
   font-size: 0.85rem;
-  font-weight: 400;
-  letter-spacing: 0.5px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
   white-space: nowrap;
   padding: 0 1rem;
-  border-left: 2px solid #e0e0e0;
-  border-right: 2px solid #e0e0e0;
+  border-left: 1px solid #e2e4e8;
+  border-right: 1px solid #e2e4e8;
 }
 
-/* Navigation Menu */
+/* ===== Main Nav Menu ===== */
 .nav-menu {
   display: flex;
   list-style: none;
-  gap: 2.5rem;
+  gap: 2.2rem;
   margin: 0;
   padding: 0;
   flex: 1;
@@ -76,12 +78,12 @@
 }
 
 .nav-link {
-  color: #4a4a4a;
+  color: #222222; /* Dark, readable */
   text-decoration: none;
   font-size: 1rem;
   font-weight: 500;
   padding: 0.5rem 0;
-  transition: all 0.3s ease;  
+  transition: color 0.2s ease;
   position: relative;
 }
 
@@ -92,12 +94,12 @@
   left: 0;
   width: 0;
   height: 2px;
-  background: #0066cc;
-  transition: width 0.3s ease;
+  background: #0056d2;
+  transition: width 0.25s ease;
 }
 
 .nav-link:hover {
-  color: #0066cc; 
+  color: #0056d2;
 }
 
 .nav-link:hover::after {
@@ -105,69 +107,103 @@
 }
 
 .nav-link.active {
-  color: #0066cc;
+  color: #0056d2;
+  font-weight: 600;
 }
 
 .nav-link.active::after {
   width: 100%;
 }
 
-/* Buttons Container */
-.nav-buttons {
+/* ===== Right-side Auth Links (SEEK / Indeed style) ===== */
+.nav-right-links {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.9rem;
   white-space: nowrap;
 }
 
-/* Upload Resume Button */
-.btn-upload {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.6rem 1.2rem;
-  background: transparent;
-  border: 2px solid #0066cc;
-  border-radius: 8px;
-  color: #0066cc;
-  font-size: 0.9rem;
+.nav-link-auth {
+  color: #0056d2;
   font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  background: none;
+  border: none;
   cursor: pointer;
-  transition: all 0.3s ease;
+  padding: 0;
+  font-family: inherit;
+  transition: color 0.2s;
 }
 
-.btn-upload:hover {
-  background: #0066cc;
-  color: #ffffff;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.3);
+.nav-link-auth:hover {
+  color: #003f9e;
+  text-decoration: underline;
 }
 
-.upload-icon {
-  width: 18px;
-  height: 18px;
+.nav-separator {
+  color: #d0d4d9;
+  font-size: 1.1rem;
+  font-weight: 300;
 }
- 
-/* Post a Job Button */
+
+.nav-lang {
+  color: #222222;
+  font-size: 0.95rem;
+}
+
+.nav-link-employer {
+  color: #111111;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-link-employer:hover {
+  background: #f0f5ff;
+  color: #0056d2;
+}
+
+/* Post Job Button (Employer) */
 .btn-post {
-  padding: 0.6rem 1.5rem;
-  background: #0066cc;
+  padding: 0.65rem 1.5rem;
+  background: #0056d2;
   border: none;
   border-radius: 8px;
   color: #ffffff;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
+  text-decoration: none;
 }
 
 .btn-post:hover {
-  background: #0052a3;
+  background: #003f9e;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.4);
+  box-shadow: 0 6px 14px rgba(0, 86, 210, 0.35);
 }
 
-/* Hamburger Menu (Mobile) */
+/* Sign out button styled like link */
+.nav-logout-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+  color: #0056d2;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav-logout-btn:hover {
+  text-decoration: underline;
+}
+
+/* ===== Hamburger Menu (Mobile) ===== */
 .menu-icon {
   display: none;
   flex-direction: column;
@@ -179,7 +215,7 @@
 .hamburger {
   width: 25px;
   height: 3px;
-  background: #1a1a1a;
+  background: #111111;
   border-radius: 3px;
   transition: all 0.3s ease;
 }
@@ -187,20 +223,21 @@
 .hamburger.active:nth-child(1) {
   transform: rotate(45deg) translate(5px, 5px);
 }
-
 .hamburger.active:nth-child(2) {
   opacity: 0;
 }
-
 .hamburger.active:nth-child(3) {
   transform: rotate(-45deg) translate(7px, -6px);
 }
 
-/* Responsive Design */
+/* Mobile-only auth links inside menu */
+.mobile-only-auth {
+  display: none;
+}
 
-/* Tablet & Small Laptops */
+/* ===== Responsive ===== */
 @media screen and (max-width: 1024px) {
-  .navbar {
+  .navbar-container {
     padding: 0 1.5rem;
   }
 
@@ -212,21 +249,19 @@
     gap: 1.5rem;
   }
 
-  .btn-upload {
-    padding: 0.5rem 1rem;
-    font-size: 0.85rem;
+  .nav-lang,
+  .nav-separator {
+    display: none;
   }
 
-  .btn-post {
-    padding: 0.5rem 1.2rem;
-    font-size: 0.85rem;
+  .nav-right-links {
+    margin-left: auto;
+    margin-right: 0.5rem;
   }
 }
 
-/* Mobile Devices */
 @media screen and (max-width: 768px) {
   .navbar {
-    padding: 0 1rem;
     height: 65px;
   }
 
@@ -234,20 +269,18 @@
     height: 60px;
   }
 
+  .navbar-container {
+    padding: 0 1rem;
+  }
+
   .navbar-logo {
     font-size: 1.5rem;
   }
 
-  .navbar-tagline {
-    display: none;
-  }
-
-  /* Show hamburger on mobile */
   .menu-icon {
     display: flex;
   }
 
-  /* Hide nav menu initially on mobile */
   .nav-menu {
     position: fixed;
     top: 65px;
@@ -259,9 +292,9 @@
     align-items: center;
     justify-content: flex-start;
     padding: 2rem 0;
-    gap: 1.5rem;
-    transition: all 0.4s ease;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    gap: 1.2rem;
+    transition: all 0.35s ease;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
   }
 
   .nav-menu.active {
@@ -274,10 +307,11 @@
   }
 
   .nav-link {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     display: block;
-    padding: 0.8rem;
+    padding: 0.75rem;
     width: 100%;
+    color: #222;
   }
 
   .nav-link::after {
@@ -285,71 +319,35 @@
   }
 
   .nav-link:hover {
-    background: #f5f9ff;
+    background: #f2f7ff;
+    color: #0056d2;
   }
 
-  /* Move buttons to bottom on mobile */
-  .nav-buttons {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: #ffffff;
-    padding: 1rem;
-    gap: 0.8rem;
-    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
-    justify-content: center;
+  /* Show auth links inside the mobile menu */
+  .mobile-only-auth {
+    display: block;
+    margin-top: 1rem;
+    border-top: 1px solid #e8eaed;
+    padding-top: 1rem;
+  }
+
+  /* Hide desktop right links */
+  .nav-right-links {
     display: none;
   }
 
-  .nav-menu.active ~ .nav-buttons {
-    display: flex;
-  }
-
-  .btn-upload {
-    flex: 1;
-    justify-content: center;
-    font-size: 0.85rem;
-    padding: 0.7rem;
-  }
-
   .btn-post {
-    flex: 1;
-    justify-content: center;
-    font-size: 0.85rem;
-    padding: 0.7rem;
-  }
-
-  .upload-icon {
-    width: 16px;
-    height: 16px;
+    margin-top: 0.8rem;
+    width: 90%;
   }
 }
 
-/* Small Mobile Devices */
 @media screen and (max-width: 480px) {
   .navbar {
-    padding: 0 0.8rem;
     height: 60px;
   }
 
   .navbar-logo {
-    font-size: 1.2rem;
-  }
-
-  .btn-upload span {
-    display: none;
-  }
-
-  .btn-upload {
-    flex: 1;
-    min-width: 50px;
-    padding: 0.6rem;
-  }
-
-  .btn-post {
-    flex: 1;
-    padding: 0.6rem;
-    font-size: 0.8rem;
+    font-size: 1.3rem;
   }
 }

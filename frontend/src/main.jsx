@@ -6,18 +6,41 @@
 // createRoot(document.getElementById('root')).render(
 //   <StrictMode>
 //     <App />
-//   </StrictMode>,
-// )
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import { BrowserRouter } from 'react-router-dom'
-import './index.css'
-import App from './App.jsx'
+//   </StrictMode>, 
+// ) 
+
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { BrowserRouter } from 'react-router-dom';
+import './index.css';
+import App from './App.jsx';
+import { AuthProvider } from './context/AuthContext.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
-      <App />
+      <AuthProvider>
+        <App />
+      </AuthProvider>
     </BrowserRouter>
   </StrictMode>,
-)
+);
+
+
+// import React from "react";
+// import ReactDOM from "react-dom/client";
+// import { GoogleOAuthProvider } from "@react-oauth/google"; // <--- IMPORT THIS
+// import "./index.css";
+// import App from "./App.jsx";
+// import { AuthProvider } from "./context/AuthContext.jsx";
+
+// ReactDOM.createRoot(document.getElementById("root")).render(
+//   <React.StrictMode>
+//     {/* WRAP YOUR APP IN THE GOOGLE PROVIDER */}
+//     <GoogleOAuthProvider clientId="YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com">
+//       <AuthProvider>
+//         <App />
+//       </AuthProvider>
+//     </GoogleOAuthProvider>
+//   </React.StrictMode>
+// );

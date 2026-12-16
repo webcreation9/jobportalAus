@@ -58,8 +58,9 @@ const AdviceArticle = () => {
           </div>
         </div>
       </section>
+      
 
-      <article className="advice-article-body container">
+     <article className="advice-article-body container">
         <img src={article.image} alt={article.title} className="advice-article-image" />
         <p className="advice-article-lead">{article.excerpt}</p>
         {article.content.map((p, i) => (

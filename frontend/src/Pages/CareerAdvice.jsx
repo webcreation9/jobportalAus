@@ -4,8 +4,9 @@ import AdviceCard from '../Component/AdviceCard';
 import CategoryPills from '../Component/CategoryPills';
 import './CareerAdvice.css';
 
+
 const CareerAdvice = () => {
-  const [data, setData] = useState(null);
+  const [data, setData] = useState(null); 
 
   useEffect(() => {
     fetch('/data/careerAdvice.json')
@@ -70,7 +71,7 @@ const CareerAdvice = () => {
               <AdviceCard key={a.slug} article={a} />
             ))}
           </div>
-        </div>
+        </div>   
       </section>
 
       {/* Popular */}
@@ -95,6 +96,7 @@ const CareerAdvice = () => {
         </div>
       </section>
     </div>
+    // <sec
   );
 };
 

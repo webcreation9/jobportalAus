@@ -162,7 +162,7 @@
 @media (max-width: 900px) {
   .advice-hero-title { font-size: 2.2rem; }
   .advice-hero-subtitle { font-size: 0.95rem; }
-  .advice-section-heading { font-size: 1.35rem; }
+  .advice-section-heading { font-size: 1.35rem; } 
 }
 
 @media (max-width: 600px) {
@@ -186,4 +186,4 @@
 @media (max-width: 380px) {
   .advice-hero-title { font-size: 1.55rem; }
   .advice-popular-item { padding: 1rem; gap: 0.7rem; }
-}
+} 

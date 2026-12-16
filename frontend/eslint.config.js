@@ -19,3 +19,9 @@ export default defineConfig([
     },
   },
 ])
+
+// export default defineConfig([
+// globalIgnores(['dist'])]),
+// {
+
+// }

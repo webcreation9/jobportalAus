@@ -1,0 +1,136 @@
+.emp-navbar {
+  background-color: #003580; /* Indeed Dark Blue */
+  color: #ffffff;
+  padding: 0 2rem;
+  height: 80px;
+  display: flex;
+  align-items: center;
+} 
+
+.emp-navbar-container { 
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+/* Logo */
+.emp-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #fff;
+  line-height: 1;
+}
+
+.emp-logo-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.emp-logo-sub {
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+/* Links */
+.emp-nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.8rem;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+}
+
+.emp-nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.emp-nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* Actions */
+.emp-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.emp-link-help {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.emp-btn-outline {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.emp-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.emp-btn-solid {
+  background-color: #fff;
+  color: #003580;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.emp-btn-solid:hover {
+  background-color: #f3f2f1;
+}
+
+.emp-divider {
+  width: 1px;
+  height: 24px;
+  background-color: rgba(255, 255, 255, 0.3);
+  margin: 0 0.5rem;
+}
+
+.emp-link-seeker {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.emp-link-seeker:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .emp-nav-links { display: none; } /* Hide center links on tablet */
+}
+
+@media (max-width: 768px) {
+  .emp-navbar { height: auto; padding: 1rem; }
+  .emp-navbar-container { flex-wrap: wrap; justify-content: center; text-align: center; }
+  .emp-nav-actions { flex-wrap: wrap; justify-content: center; }
+}

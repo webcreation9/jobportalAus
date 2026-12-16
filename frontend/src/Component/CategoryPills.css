@@ -17,7 +17,7 @@
   text-decoration: none;
   transition: all 0.25s ease;
   white-space: nowrap;
-}
+} 
 
 .category-pill:hover {
   border-color: var(--pill-color, #0066cc);

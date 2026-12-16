@@ -449,11 +449,12 @@
 // };
 
 // export default AboutUs;
+
 import React, { useState, useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom'; 
 import './AboutUs.css';
 
-// ===== Animated Counter Component =====
+// ===== Animated Counter Component ===== 
 const AnimatedCounter = ({ end, duration = 2000, suffix = '' }) => {
   const [count, setCount] = useState(0);
   const countRef = useRef(null);
@@ -490,7 +491,7 @@ const AnimatedCounter = ({ end, duration = 2000, suffix = '' }) => {
 
   return (
     <span ref={countRef} className="counter-value">
-      {count.toLocaleString()}{suffix}
+      {count.toLocaleString()}{suffix} 
     </span>
   );
 };

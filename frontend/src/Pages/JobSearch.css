@@ -1,0 +1,341 @@
+/* ===== Page Shell ===== */
+.jobsearch-page {
+  margin-top: 80px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f6f7f8;
+  min-height: 100vh;
+  padding-bottom: 60px;
+}
+
+/* Top header/search row */
+.jobsearch-header {
+  background: #fff;
+  border-bottom: 1px solid #e4e2e0;
+  padding: 20px 24px 12px;
+}
+
+.jobsearch-top-row {
+  max-width: 1200px;
+  margin: 0 auto 12px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.jobsearch-input {
+  flex: 1;
+  min-width: 220px;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #d4d2d0;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #fff;
+}
+
+.jobsearch-select {
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #d4d2d0;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #fff;
+}
+
+.jobsearch-filter-row {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filter-pill {
+  border: 1px solid #d4d2d0;
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #2d2d2d;
+}
+
+.filter-pill.active {
+  background: #e6f0ff;
+  border-color: #2557a7;
+  color: #2557a7;
+  font-weight: 600;
+}
+
+.save-search {
+  margin-left: auto;
+  font-size: 14px;
+  color: #2557a7;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* ===== Layout ===== */
+.jobsearch-layout {
+  max-width: 1200px;
+  margin: 24px auto 0;
+  display: grid;
+  grid-template-columns: 1.05fr 1.25fr;
+  gap: 24px;
+  padding: 0 20px;
+}
+
+/* Left scrollable list */
+.jobsearch-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.jobsearch-list-header {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.jobsearch-list-header h2 {
+  font-size: 22px;
+  color: #2d2d2d;
+  margin: 0;
+}
+
+.jobsearch-count {
+  color: #767676;
+  font-size: 14px;
+}
+
+.jobsearch-cards-scroll {
+  max-height: calc(100vh - 260px);
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+/* Job Card (left) */
+.jobsearch-card {
+  background: #fff;
+  border: 1px solid #e4e2e0;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.jobsearch-card:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.jobsearch-card.active {
+  border-color: #2557a7;
+  box-shadow: 0 6px 20px rgba(37, 87, 167, 0.18);
+}
+
+.jobsearch-card-banner {
+  height: 54px;
+  background: linear-gradient(120deg, #dbe7ff 0%, #f5f7ff 100%);
+}
+
+.jobsearch-card-body {
+  padding: 14px 16px;
+}
+
+.jobsearch-posted {
+  font-size: 12px;
+  color: #767676;
+}
+
+.jobsearch-card-title {
+  margin: 4px 0 6px;
+  font-size: 17px;
+  color: #1a1a1a;
+}
+
+.jobsearch-company {
+  margin: 0;
+  font-size: 14px;
+  color: #2d2d2d;
+  font-weight: 600;
+}
+
+.jobsearch-meta {
+  margin: 2px 0;
+  font-size: 13px;
+  color: #767676;
+}
+
+.jobsearch-salary {
+  margin: 4px 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.jobsearch-keypoints {
+  border-top: 1px dashed #e4e2e0;
+  padding-top: 8px;
+}
+
+.keypoint-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #0b7a4b;
+  letter-spacing: 0.5px;
+}
+
+.jobsearch-keypoints ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.jobsearch-keypoints li {
+  font-size: 12.5px;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+/* Right details panel */
+.jobsearch-right {
+  position: relative;
+}
+
+.jobsearch-detail-card {
+  background: #fff;
+  border: 1px solid #e4e2e0;
+  border-radius: 10px;
+  padding: 26px;
+  position: sticky;
+  top: 100px;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.detail-header h1 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  color: #1a1a1a;
+}
+
+.detail-company {
+  font-size: 15px;
+  font-weight: 600;
+  color: #2d2d2d;
+  margin: 0 0 4px;
+}
+
+.detail-meta {
+  font-size: 14px;
+  color: #767676;
+  margin: 0 0 6px;
+}
+
+.detail-salary {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0b7a4b;
+  margin: 0;
+}
+
+.jobsearch-apply-btn {
+  background: #2557a7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.jobsearch-apply-btn:hover {
+  background: #1a3f7a;
+}
+
+.jobsearch-detail-card hr {
+  border: none;
+  border-top: 1px solid #e4e2e0;
+  margin: 18px 0;
+}
+
+.jobsearch-detail-card h3 {
+  margin: 0 0 8px;
+  color: #2d2d2d;
+  font-size: 18px;
+}
+
+.detail-description {
+  color: #444;
+  font-size: 15px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.jobsearch-detail-empty {
+  background: #fff;
+  border: 1px solid #e4e2e0;
+  border-radius: 10px;
+  padding: 60px 20px;
+  color: #767676;
+  text-align: center;
+  font-size: 16px;
+  position: sticky;
+  top: 100px;
+}
+
+.jobsearch-empty-list {
+  background: #fff;
+  border: 1px dashed #d4d2d0;
+  border-radius: 10px;
+  padding: 30px 20px;
+  color: #767676;
+  text-align: center;
+}
+
+/* Loading */
+.jobsearch-loading {
+  padding: 100px 20px;
+  text-align: center;
+  color: #767676;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .jobsearch-layout {
+    grid-template-columns: 1fr;
+  }
+  .jobsearch-right {
+    order: -1; /* details on top on mobile */
+  }
+  .jobsearch-detail-card,
+  .jobsearch-detail-empty {
+    position: static;
+  }
+  .jobsearch-cards-scroll {
+    max-height: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .jobsearch-page { margin-top: 65px; }
+  .jobsearch-top-row { flex-direction: column; }
+  .jobsearch-input,
+  .jobsearch-select { width: 100%; }
+  .jobsearch-filter-row { gap: 8px; }
+  .save-search { width: 100%; margin-left: 0; text-align: right; }
+  .jobsearch-layout { padding: 0 12px; }
+  .jobsearch-detail-card { padding: 18px; }
+  .detail-header h1 { font-size: 20px; }
+  .jobsearch-apply-btn { width: 100%; }
+}
