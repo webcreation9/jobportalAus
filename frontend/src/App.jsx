@@ -118,19 +118,35 @@
 // export default App;
 
 
+// import { Routes, Route, Navigate } from 'react-router-dom';
+// import Navbar from './Component/Navbar';
+// import Footer from './Component/Footer';
+// import Home from './pages/Home';
+// import AboutUs from './pages/AboutUs';
+// import CareerAdvice from './pages/CareerAdvice';
+// import AdviceCategory from './Pages/AdviceCategory';
+// import AdviceArticle from './Pages/AdviceArticle';
+// import EmployersLanding from './pages/EmployersLanding';
+// import Login from './pages/Login';
+// import PostJob from './pages/PostJob';
+// import JobSearch from './Pages/JobSearch';
+// import Profile from './pages/Profile';
+// import ProtectedRoute from './Component/ProtectedRoute';
+// import './App.css';
+
 import { Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './Component/Navbar';
 import Footer from './Component/Footer';
-import Home from './pages/Home';
-import AboutUs from './pages/AboutUs';
-import CareerAdvice from './pages/CareerAdvice';
+import Home from './Pages/Home';
+import AboutUs from './Pages/AboutUs';
+import CareerAdvice from './Pages/CareerAdvice';
 import AdviceCategory from './Pages/AdviceCategory';
 import AdviceArticle from './Pages/AdviceArticle';
-import EmployersLanding from './pages/EmployersLanding';
-import Login from './pages/Login';
-import PostJob from './pages/PostJob';
+import EmployersLanding from './Pages/EmployersLanding';
+import Login from './Pages/Login';
+import PostJob from './Pages/PostJob';
 import JobSearch from './Pages/JobSearch';
-import Profile from './pages/Profile';
+import Profile from './Pages/Profile';
 import ProtectedRoute from './Component/ProtectedRoute';
 import './App.css';
 
